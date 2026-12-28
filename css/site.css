@@ -232,6 +232,29 @@ html, body {
 	margin: 0 0 16px;
 }
 
+/* ---- photos across the main column ---- */
+
+.wide-photo {
+	margin: 0 0 28px;
+}
+.main-col .wide-photo img {
+	display: block;
+	position: static;
+	float: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	max-width: 100%;
+	width: 100%;
+	height: auto;
+}
+.wide-photo figcaption {
+	font-size: 0.65em;
+	line-height: 1.5;
+	color: #444;
+	margin-top: 8px;
+}
+
 /* ---- writing and press lists ---- */
 
 .main-col p.link-intro {
