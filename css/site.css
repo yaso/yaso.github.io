@@ -232,6 +232,41 @@ html, body {
 	margin: 0 0 16px;
 }
 
+/* ---- writing and press lists ---- */
+
+.main-col p.link-intro {
+	margin: 0 0 12px;
+}
+.main-col ul.link-list {
+	list-style: none;
+	margin: 0 0 36px;
+	padding: 0;
+	font-size: inherit;
+	text-align: left;
+}
+.link-list li {
+	margin: 0 0 12px;
+	line-height: 1.5;
+}
+.link-list a,
+.link-intro a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: var(--yellow);
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+}
+.link-list a:hover,
+.link-intro a:hover {
+	color: var(--yellow-dark);
+	text-decoration-color: var(--yellow-dark);
+}
+.link-meta {
+	font-size: 0.75em;
+	color: #666;
+	margin-left: 4px;
+}
+
 /* ---- footnote-style margin notes ---- */
 
 a.margin-note {
